@@ -1,0 +1,12 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pt
+*.onnx
+*.engine
+*.zip
+*.cache
+runs/
+datasets/
+ACDC_baseline/
+ACDC_KAGGLE_READY/
+.env
