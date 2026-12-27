@@ -15,3 +15,7 @@ These scores come from the original training log. Compare future models on the s
 ## Run the baseline
 
 Follow the [Kaggle setup instructions](YOLOv8/YOLOv8n/README.md) and open the [training notebook](YOLOv8/YOLOv8n/YOLOv8n_ACDC_Baseline.ipynb). The notebook checks the image and label pairs, fine-tunes the model for 15 epochs and evaluates the best checkpoint. The ACDC images, prepared labels and model weights are external to this repository.
+
+## Weather augmentation
+
+[YOLO-Aug](https://github.com/Reeshchand/YOLO-Aug) adds one synthetic fog, rain, snow or low-light variant per training image. It uses 3,200 training images and keeps the same 406 validation images. The separate repository includes a [Kaggle notebook](https://github.com/Reeshchand/YOLO-Aug/blob/main/YOLOv8n_ACDC_Weather_Augmentation.ipynb) and a [Python training script](https://github.com/Reeshchand/YOLO-Aug/blob/main/acdc_weather_augmentation_train.py).
